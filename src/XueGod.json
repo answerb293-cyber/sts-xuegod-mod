@@ -3,7 +3,7 @@
   "name": "学神",
   "author": "Frisk239",
   "description": "自制角色「学神」：以压力透支为核心的校园主题角色。85 张牌（84 张可收集 + 状态牌「走神」）、18 个自定义能力、8 件专属遗物（含初始遗物「学霸笔记」）、3 瓶专属药水（Common / Uncommon / Rare）。",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "min_game_version": "0.114.0",
   "has_dll": true,
   "has_pck": true,

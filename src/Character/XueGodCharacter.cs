@@ -10,7 +10,7 @@ namespace XueGod.Character;
 
 /// <summary>
 /// 学神本体。数值（72 HP / 99 金币 / 3 能量）见 docs/m1-card-design.md §1。
-/// 10 张初始牌组：鸟喷 ×4、格挡 ×4、凶恶 ×1、压力着你 ×1。
+/// 10 张初始牌组：打击 ×4、格挡 ×4、凶恶 ×1、压力着你 ×1。
 /// </summary>
 public class XueGodCharacter : PlaceholderCharacterModel
 {

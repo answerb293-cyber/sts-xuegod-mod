@@ -1,5 +1,5 @@
 ﻿{
-  "XUEGOD-XUE_GOD_STRIKE.title": "鸟喷",
+  "XUEGOD-XUE_GOD_STRIKE.title": "打击",
   "XUEGOD-XUE_GOD_STRIKE.description": "造成 {Damage:diff()} 点伤害。",
 
   "XUEGOD-XUE_GOD_DEFEND.title": "格挡",
@@ -149,8 +149,8 @@
   "XUEGOD-XUE_GOD_CHEAT_SHEET.title": "小抄",
   "XUEGOD-XUE_GOD_CHEAT_SHEET.description": "[gold]透支[/gold]：抽 {Cards:diff()} 张牌，获得 1 点能量，获得 2 层[gold]压力[/gold]。",
 
-  "XUEGOD-XUE_GOD_SKIP_PE.title": "体活课自习",
-  "XUEGOD-XUE_GOD_SKIP_PE.description": "获得 {Block:diff()} 点[gold]格挡[/gold]；你每有 1 层[gold]压力[/gold]，额外获得 {IfUpgraded:show:5|4} 点[gold]格挡[/gold]。\n获得 {IfUpgraded:show:2|1} 层[gold]免压[/gold]。",
+  "XUEGOD-XUE_GOD_SKIP_P_E.title": "体活课自习",
+  "XUEGOD-XUE_GOD_SKIP_P_E.description": "获得 {Block:diff()} 点[gold]格挡[/gold]；你每有 1 层[gold]压力[/gold]，额外获得 {IfUpgraded:show:5|4} 点[gold]格挡[/gold]。\n获得 {IfUpgraded:show:2|1} 层[gold]免压[/gold]。",
 
   "XUEGOD-XUE_GOD_GROUP_STUDY.title": "联考互助",
   "XUEGOD-XUE_GOD_GROUP_STUDY.description": "[gold]甩锅[/gold]：使一名队友获得 {Block:diff()} 点[gold]格挡[/gold]和 {Energy:energyIcons()}，\n移除你至多 2 层[gold]压力[/gold]。",

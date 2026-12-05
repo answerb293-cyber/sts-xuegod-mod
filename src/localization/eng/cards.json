@@ -1,5 +1,5 @@
 ﻿{
-  "XUEGOD-XUE_GOD_STRIKE.title": "Bird Spit",
+  "XUEGOD-XUE_GOD_STRIKE.title": "Strike",
   "XUEGOD-XUE_GOD_STRIKE.description": "Deal {Damage:diff()} damage.",
 
   "XUEGOD-XUE_GOD_DEFEND.title": "Defend",
@@ -149,8 +149,8 @@
   "XUEGOD-XUE_GOD_CHEAT_SHEET.title": "Cheat Sheet",
   "XUEGOD-XUE_GOD_CHEAT_SHEET.description": "[gold]Overdraft[/gold]: draw {Cards:diff()} card(s), gain 1 Energy, and gain 2 [gold]Pressure[/gold].",
 
-  "XUEGOD-XUE_GOD_SKIP_PE.title": "Skip PE Class",
-  "XUEGOD-XUE_GOD_SKIP_PE.description": "Gain {Block:diff()} [gold]Block[/gold], plus {IfUpgraded:show:5|4} more for each [gold]Pressure[/gold] you have.\nGain {IfUpgraded:show:2|1} [gold]Pressure Exempt[/gold].",
+  "XUEGOD-XUE_GOD_SKIP_P_E.title": "Skip PE Class",
+  "XUEGOD-XUE_GOD_SKIP_P_E.description": "Gain {Block:diff()} [gold]Block[/gold], plus {IfUpgraded:show:5|4} more for each [gold]Pressure[/gold] you have.\nGain {IfUpgraded:show:2|1} [gold]Pressure Exempt[/gold].",
 
   "XUEGOD-XUE_GOD_GROUP_STUDY.title": "Group Study",
   "XUEGOD-XUE_GOD_GROUP_STUDY.description": "[gold]Blame-Shift[/gold]: an ally gains {Block:diff()} [gold]Block[/gold] and {Energy:energyIcons()}.\nRemove up to 2 of your [gold]Pressure[/gold].",

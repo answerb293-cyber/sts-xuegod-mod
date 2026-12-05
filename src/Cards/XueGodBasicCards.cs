@@ -11,7 +11,7 @@ using XueGod.Pools;
 
 namespace XueGod.Cards;
 
-/// <summary>鸟喷：1 费，造成 6(9) 点伤害。初始牌组 ×4。</summary>
+/// <summary>打击：1 费，造成 6(9) 点伤害。初始牌组 ×4。</summary>
 [Pool(typeof(XueGodCardPool))]
 public sealed class XueGodStrike : CustomCardModel
 {
