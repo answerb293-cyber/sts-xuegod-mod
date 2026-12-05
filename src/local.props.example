@@ -1,0 +1,19 @@
+<Project>
+  <!--
+    复制本文件为 local.props（已被 .gitignore 忽略）后按需填写。
+    任何一项留空都会退回 Sts2PathDiscovery.props / WorkshopDiscovery.props 的自动发现。
+  -->
+  <PropertyGroup>
+    <!-- 例：D:\SteamLibrary\steamapps\common\Slay the Spire 2 -->
+    <Sts2Path></Sts2Path>
+
+    <!-- 一般不用改，默认 $(Sts2Path)\data_sts2_windows_x86_64 -->
+    <Sts2DataDir></Sts2DataDir>
+
+    <!-- 例：D:\SteamLibrary\steamapps\workshop\content\2868840\3737335127\BaseLib\BaseLib.dll -->
+    <BaseLibPath></BaseLibPath>
+
+    <!-- 想本地编译到别的目录时改这里 -->
+    <ModDeployDir></ModDeployDir>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,17 @@
+{
+  "XUEGOD-XUE_GOD_CHARACTER.title": "学神",
+  "XUEGOD-XUE_GOD_CHARACTER.shortTitle": "学神",
+  "XUEGOD-XUE_GOD_CHARACTER.titleObject": "学神",
+  "XUEGOD-XUE_GOD_CHARACTER.description": "来自中国高中的传奇卷王。\n擅长透支未来换取极致爆发，在抗压与甩锅之间游刃有余。",
+  "XUEGOD-XUE_GOD_CHARACTER.aromaPrinciple": "[sine][gold]昨晚又刷了两套卷子……[/gold][/sine]",
+  "XUEGOD-XUE_GOD_CHARACTER.banter.alive.endTurnPing": "[sine]这题我见过。[/sine]",
+  "XUEGOD-XUE_GOD_CHARACTER.banter.dead.endTurnPing": "……下课再说。",
+  "XUEGOD-XUE_GOD_CHARACTER.cardsModifierTitle": "学神卡牌",
+  "XUEGOD-XUE_GOD_CHARACTER.cardsModifierDescription": "学神卡牌现在会出现在奖励与商店中。",
+  "XUEGOD-XUE_GOD_CHARACTER.eventDeathPrevention": "高考还没结束，不能倒在这里。",
+  "XUEGOD-XUE_GOD_CHARACTER.goldMonologue": "[sine]先去小卖部买瓶冰红茶再说。[/sine]",
+  "XUEGOD-XUE_GOD_CHARACTER.possessiveAdjective": "他的",
+  "XUEGOD-XUE_GOD_CHARACTER.pronounObject": "他",
+  "XUEGOD-XUE_GOD_CHARACTER.pronounPossessive": "他的",
+  "XUEGOD-XUE_GOD_CHARACTER.pronounSubject": "他"
+}

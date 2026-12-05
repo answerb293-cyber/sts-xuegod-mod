@@ -1,0 +1,12 @@
+# 构建产物
+bin/
+obj/
+*.user
+*.pdb
+
+# 本机路径覆盖（AGENTS.md: 禁止提交硬编码路径）
+local.props
+
+# 玩家自备卡面（ADR-0003：绝不提交同学照片）
+custom_portraits/**
+!custom_portraits/README.txt

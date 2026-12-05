@@ -14,13 +14,10 @@ obj/
 .vs/
 .idea/
 
-# Godot local cache & auto-generated import metadata
+# Godot local cache
 .godot/
-*.import
-*.cs.uid
 
 # Local machine overrides & secrets
 .env
-local.props
 *.local.props
 Directory.Build.user.props

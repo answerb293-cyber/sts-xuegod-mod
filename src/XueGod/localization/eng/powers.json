@@ -1,26 +1,54 @@
-{
-  "XUEGOD-PRESSURE_POWER.title": "Pressure",
-  "XUEGOD-PRESSURE_POWER.description": "Drains Energy next turn and carries over unpaid stacks. Reaching the cap triggers Meltdown.",
-  "XUEGOD-PRESSURE_POWER.smartDescription": "You have [blue]{Amount}[/blue] Pressure. Drains Energy next turn and carries over remainder; triggers Meltdown at cap.",
-  "XUEGOD-MELTDOWN_POWER.title": "Meltdown",
-  "XUEGOD-MELTDOWN_POWER.description": "Cannot gain Overdraft bonuses for the rest of this turn.",
-  "XUEGOD-MELTDOWN_POWER.smartDescription": "Cannot gain Overdraft bonuses for the rest of this turn.",
-  "XUEGOD-PRESSURE_EXEMPT_POWER.title": "Pressure Exempt",
-  "XUEGOD-PRESSURE_EXEMPT_POWER.description": "Reduces next turn's Pressure energy drain by [blue]X[/blue].",
-  "XUEGOD-PRESSURE_EXEMPT_POWER.smartDescription": "Reduces next turn's Pressure energy drain by [blue]{Amount}[/blue].",
-  "XUEGOD-STEADY_NERVES_POWER.title": "Steady Nerves",
-  "XUEGOD-STEADY_NERVES_POWER.description": "Whenever you gain or lose Pressure, gain [blue]X[/blue] Block.",
-  "XUEGOD-STEADY_NERVES_POWER.smartDescription": "Whenever you gain or lose Pressure, gain [blue]{Amount}[/blue] Block.",
-  "XUEGOD-GRIND_POWER.title": "Grindhound",
-  "XUEGOD-GRIND_POWER.description": "At the start of your turn, trigger [blue]X[/blue] times: draw 1 card or gain 1 Energy.",
-  "XUEGOD-GRIND_POWER.smartDescription": "At the start of your turn, trigger [blue]{Amount}[/blue] times: draw 1 card or gain 1 Energy.",
+﻿{
+  "XUEGOD-XUE_GOD_PRESSURE_POWER.title": "Pressure",
+  "XUEGOD-XUE_GOD_PRESSURE_POWER.description": "After Energy resets, lose that much Energy and remove the same number of stacks. Unpaid stacks carry over.",
+
+  "XUEGOD-XUE_GOD_MELTDOWN_POWER.title": "Meltdown",
+  "XUEGOD-XUE_GOD_MELTDOWN_POWER.description": "You cannot gain more Pressure this turn. Removed at end of turn.",
+
+  "XUEGOD-XUE_GOD_PRESSURE_EXEMPT_POWER.title": "Pressure Exempt",
+  "XUEGOD-XUE_GOD_PRESSURE_EXEMPT_POWER.description": "The next Pressure settlement loses less Energy. Removed after triggering.",
+
+  "XUEGOD-XUE_GOD_STEADY_NERVES_POWER.title": "Nerves of Steel",
+  "XUEGOD-XUE_GOD_STEADY_NERVES_POWER.description": "Whenever you gain or lose Pressure, gain Block (more per stack).",
+
+  "XUEGOD-XUE_GOD_GRIND_POWER.title": "Grindhound",
+  "XUEGOD-XUE_GOD_GRIND_POWER.description": "At the start of each turn, randomly draw 1 card or gain 1 Energy.",
+
   "XUEGOD-XUE_GOD_FORM_POWER.title": "XueGod Form",
-  "XUEGOD-XUE_GOD_FORM_POWER.description": "Pressure no longer drains Energy. Gain [blue]2×X[/blue] Pressure each turn (capped at cap - 1).",
-  "XUEGOD-XUE_GOD_FORM_POWER.smartDescription": "Pressure no longer drains Energy. Gain [blue]{Amount}[/blue]×2 Pressure each turn (up to cap - 1).",
-  "XUEGOD-PRESSURE_MASTER_POWER.title": "Pressure Master",
-  "XUEGOD-PRESSURE_MASTER_POWER.description": "Raises Pressure cap by [blue]X[/blue]; gain [blue]X[/blue] Block per Pressure at end of turn.",
-  "XUEGOD-PRESSURE_MASTER_POWER.smartDescription": "Raises Pressure cap by [blue]{Amount}[/blue]; gain [blue]{Amount}[/blue] Block per Pressure at end of turn.",
-  "XUEGOD-DOUBLE_NEXT_ATTACK_POWER.title": "All-Night Surge",
-  "XUEGOD-DOUBLE_NEXT_ATTACK_POWER.description": "Your next [blue]X[/blue] Attacks this turn deal double damage.",
-  "XUEGOD-DOUBLE_NEXT_ATTACK_POWER.smartDescription": "Your next [blue]{Amount}[/blue] Attacks this turn deal double damage."
+  "XUEGOD-XUE_GOD_FORM_POWER.description": "At the start of each turn, gain 2 Pressure. Pressure no longer drains your Energy.",
+
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER_POWER.title": "Stress King",
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER_POWER.description": "Increases your Pressure Cap. At end of turn, gain Block per Pressure.",
+
+  "XUEGOD-XUE_GOD_ALL_NIGHTER_POWER.title": "All-Nighter Charge",
+  "XUEGOD-XUE_GOD_ALL_NIGHTER_POWER.description": "Your next Attacks deal double damage.",
+
+  "XUEGOD-XUE_GOD_CRAM_SESSION_POWER.title": "Cram Session",
+  "XUEGOD-XUE_GOD_CRAM_SESSION_POWER.description": "Whenever you gain Pressure, draw 1 card (limited times per turn).",
+
+  "XUEGOD-XUE_GOD_SCHOLARSHIP_POWER.title": "Scholarship",
+  "XUEGOD-XUE_GOD_SCHOLARSHIP_POWER.description": "Whenever you remove Pressure, gain 1 Energy (limited times per turn).",
+
+  "XUEGOD-XUE_GOD_LATE_NIGHT_LAMP_POWER.title": "Late-Night Lamp",
+  "XUEGOD-XUE_GOD_LATE_NIGHT_LAMP_POWER.description": "At the end of your turn, if you have Pressure, deal damage to ALL enemies. Doubled at 3+ Pressure.",
+
+  "XUEGOD-XUE_GOD_REVIEW_PLAN_POWER.title": "Review Plan",
+  "XUEGOD-XUE_GOD_REVIEW_PLAN_POWER.description": "At the start of each turn, gain Pressure Exempt.",
+
+  "XUEGOD-XUE_GOD_BLAME_ART_POWER.title": "Blame Master",
+  "XUEGOD-XUE_GOD_BLAME_ART_POWER.description": "Whenever you actively remove Pressure, deal damage to ALL enemies for each stack removed.",
+
+  "XUEGOD-XUE_GOD_RANK_ONE_POWER.title": "Rank One",
+  "XUEGOD-XUE_GOD_RANK_ONE_POWER.description": "At the start of each turn, if you have Pressure, gain Strength.",
+
+  "XUEGOD-XUE_GOD_TIME_MANAGEMENT_POWER.title": "Time Management Master",
+  "XUEGOD-XUE_GOD_TIME_MANAGEMENT_POWER.description": "Increases your Pressure Cap. The first active Pressure removal each turn draws cards and grants Energy.",
+
+  "XUEGOD-XUE_GOD_IRON_WILL_POWER.title": "Stress-Proof Body",
+  "XUEGOD-XUE_GOD_IRON_WILL_POWER.description": "Gain Block at the start of each turn. Doubled while you have Pressure.",
+
+  "XUEGOD-XUE_GOD_RELAXED_RHYTHM_POWER.title": "Relaxed Rhythm",
+  "XUEGOD-XUE_GOD_RELAXED_RHYTHM_POWER.description": "If you end your turn with no Pressure, gain Energy and draw cards at the start of your next turn.",
+  "XUEGOD-XUE_GOD_FLOW_STATE_POWER.title": "Flow State",
+  "XUEGOD-XUE_GOD_FLOW_STATE_POWER.description": "Whenever your [gold]Pressure[/gold] goes from 0 to above 0, draw 2 cards (2 more per stack)."
 }

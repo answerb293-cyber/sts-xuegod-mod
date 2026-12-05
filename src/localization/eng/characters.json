@@ -1,0 +1,17 @@
+{
+  "XUEGOD-XUE_GOD_CHARACTER.title": "XueGod",
+  "XUEGOD-XUE_GOD_CHARACTER.shortTitle": "XueGod",
+  "XUEGOD-XUE_GOD_CHARACTER.titleObject": "XueGod",
+  "XUEGOD-XUE_GOD_CHARACTER.description": "A legendary Chinese high-school top student.\nOverdrafts future turns into Pressure, thriving on burst, endurance, and blame-shifting.",
+  "XUEGOD-XUE_GOD_CHARACTER.aromaPrinciple": "[sine][gold]Just two more mock exams tonight...[/gold][/sine]",
+  "XUEGOD-XUE_GOD_CHARACTER.banter.alive.endTurnPing": "[sine]I've seen this problem before.[/sine]",
+  "XUEGOD-XUE_GOD_CHARACTER.banter.dead.endTurnPing": "...Talk after class.",
+  "XUEGOD-XUE_GOD_CHARACTER.cardsModifierTitle": "XueGod Cards",
+  "XUEGOD-XUE_GOD_CHARACTER.cardsModifierDescription": "XueGod cards now appear in rewards and shops.",
+  "XUEGOD-XUE_GOD_CHARACTER.eventDeathPrevention": "Gaokao isn't over yet.",
+  "XUEGOD-XUE_GOD_CHARACTER.goldMonologue": "[sine]Time for an iced black tea from the canteen.[/sine]",
+  "XUEGOD-XUE_GOD_CHARACTER.possessiveAdjective": "his",
+  "XUEGOD-XUE_GOD_CHARACTER.pronounObject": "him",
+  "XUEGOD-XUE_GOD_CHARACTER.pronounPossessive": "his",
+  "XUEGOD-XUE_GOD_CHARACTER.pronounSubject": "he"
+}

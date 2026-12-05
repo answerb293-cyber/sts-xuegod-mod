@@ -1,5 +1,37 @@
 {
   "XUEGOD-TOP_STUDENT_NOTES.title": "学霸笔记",
-  "XUEGOD-TOP_STUDENT_NOTES.description": "每场战斗首次获得[gold]压力[/gold]时，获得[blue]5[/blue]点[gold]格挡[/gold]并抽[blue]1[/blue]张牌。",
-  "XUEGOD-TOP_STUDENT_NOTES.flavor": "红蓝黑三色工整批注，传闻借阅一次就能多考二十分。"
+  "XUEGOD-TOP_STUDENT_NOTES.description": "每场战斗首次获得[gold]压力[/gold]时，获得 5 点[gold]格挡[/gold]并抽 1 张牌。",
+  "XUEGOD-TOP_STUDENT_NOTES.flavor": "扉页上写着：压力是守恒的，只是换个人扛。",
+
+  "XUEGOD-XUE_GOD_RED_PEN.title": "老师红笔",
+  "XUEGOD-XUE_GOD_RED_PEN.description": "每场战斗首次获得[gold]压力[/gold]时，给予所有敌人 1 层[gold]易伤[/gold]。",
+  "XUEGOD-XUE_GOD_RED_PEN.flavor": "满纸红叉，让人瞬间清醒。",
+
+  "XUEGOD-XUE_GOD_THERMOS.title": "枸杞保温杯",
+  "XUEGOD-XUE_GOD_THERMOS.description": "每场战斗首次主动移除[gold]压力[/gold]时，获得 8 点[gold]格挡[/gold]并回复 3 点生命。",
+  "XUEGOD-XUE_GOD_THERMOS.flavor": "保温杯里泡枸杞，高三人的最后倔强。",
+
+  "XUEGOD-XUE_GOD_CORRECTION_TAPE.title": "修正带",
+  "XUEGOD-XUE_GOD_CORRECTION_TAPE.description": "你的[gold]压力上限[/gold]提高 1 层。\n每回合首次主动移除[gold]压力[/gold]时，对所有敌人造成 4 点伤害。",
+  "XUEGOD-XUE_GOD_CORRECTION_TAPE.flavor": "涂掉重来，假装刚才什么都没发生。",
+
+  "XUEGOD-XUE_GOD_COUNTDOWN_CALENDAR.title": "高考倒计时牌",
+  "XUEGOD-XUE_GOD_COUNTDOWN_CALENDAR.description": "每场战斗的第 1 回合开始时，获得 1 点[gold]能量[/gold]与 1 层[gold]压力[/gold]。",
+  "XUEGOD-XUE_GOD_COUNTDOWN_CALENDAR.flavor": "距离高考仅剩一天，每天都是冲刺。",
+
+  "XUEGOD-XUE_GOD_CLASS_BADGE.title": "三好学生奖状",
+  "XUEGOD-XUE_GOD_CLASS_BADGE.description": "每场战斗首次触发[gold]破防[/gold]时，获得 2 点[gold]力量[/gold]与 10 点[gold]格挡[/gold]。",
+  "XUEGOD-XUE_GOD_CLASS_BADGE.flavor": "破防归破防，奖状不能丢。",
+
+  "XUEGOD-XUE_GOD_CANTEEN_CARD.title": "校园一卡通",
+  "XUEGOD-XUE_GOD_CANTEEN_CARD.description": "每回合开始时获得 1 层[gold]免压[/gold]。",
+  "XUEGOD-XUE_GOD_CANTEEN_CARD.flavor": "嘀——今天小卖部又刷爆了。",
+
+  "XUEGOD-XUE_GOD_GOLDEN_SCROLL.title": "清北保送书",
+  "XUEGOD-XUE_GOD_GOLDEN_SCROLL.description": "每回合开始时获得 1 点[gold]能量[/gold]。\n每场战斗开始时获得 2 层[gold]压力[/gold]。",
+  "XUEGOD-XUE_GOD_GOLDEN_SCROLL.flavor": "退路已备好，但每一步都得扛着压力往前走。",
+
+  "XUEGOD-XUE_GOD_TOP_STUDENT_NOTES.title": "学霸笔记",
+  "XUEGOD-XUE_GOD_TOP_STUDENT_NOTES.description": "每场战斗首次获得[gold]压力[/gold]时，获得 5 点[gold]格挡[/gold]并抽 1 张牌。",
+  "XUEGOD-XUE_GOD_TOP_STUDENT_NOTES.flavor": "扉页上写着：压力是守恒的，只是换个人扛。"
 }

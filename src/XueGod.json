@@ -1,17 +1,14 @@
-{
+﻿{
   "id": "XueGod",
-  "name": "学神 (XueGod)",
+  "name": "学神",
   "author": "Frisk239",
-  "description": "中国高中主题自定义角色「学神」，围绕压力透支、抗压内卷与甩锅摆烂三大流派打造。",
-  "version": "0.1.0",
+  "description": "自制角色「学神」：以压力透支为核心的校园主题角色。85 张牌（84 张可收集 + 状态牌「走神」）、18 个自定义能力、8 件专属遗物（含初始遗物「学霸笔记」）、3 瓶专属药水（Common / Uncommon / Rare）。",
+  "version": "1.0.0",
   "min_game_version": "0.114.0",
-  "has_pck": true,
   "has_dll": true,
+  "has_pck": true,
   "affects_gameplay": true,
   "dependencies": [
-    {
-      "id": "BaseLib",
-      "min_version": "3.4.0"
-    }
+    { "id": "BaseLib", "min_version": "3.4.0" }
   ]
 }

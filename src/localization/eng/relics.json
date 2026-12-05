@@ -1,0 +1,37 @@
+{
+  "XUEGOD-TOP_STUDENT_NOTES.title": "Top Student's Notes",
+  "XUEGOD-TOP_STUDENT_NOTES.description": "The first time you gain [gold]Pressure[/gold] each combat, gain 5 [gold]Block[/gold] and draw 1 card.",
+  "XUEGOD-TOP_STUDENT_NOTES.flavor": "The first page reads: pressure is conserved, it just changes who carries it.",
+
+  "XUEGOD-XUE_GOD_RED_PEN.title": "Teacher's Red Pen",
+  "XUEGOD-XUE_GOD_RED_PEN.description": "The first time you gain [gold]Pressure[/gold] each combat, apply 1 [gold]Vulnerable[/gold] to ALL enemies.",
+  "XUEGOD-XUE_GOD_RED_PEN.flavor": "A page full of red crosses sobers anyone up instantly.",
+
+  "XUEGOD-XUE_GOD_THERMOS.title": "Goji Thermos",
+  "XUEGOD-XUE_GOD_THERMOS.description": "The first time you actively remove [gold]Pressure[/gold] each combat, gain 8 [gold]Block[/gold] and heal 3 HP.",
+  "XUEGOD-XUE_GOD_THERMOS.flavor": "Goji berries in a thermos: the last stubbornness of senior year.",
+
+  "XUEGOD-XUE_GOD_CORRECTION_TAPE.title": "Correction Tape",
+  "XUEGOD-XUE_GOD_CORRECTION_TAPE.description": "Increase your [gold]Pressure Cap[/gold] by 1.\nThe first time you actively remove [gold]Pressure[/gold] each turn, deal 4 damage to ALL enemies.",
+  "XUEGOD-XUE_GOD_CORRECTION_TAPE.flavor": "Smear it and start over, pretending nothing just happened.",
+
+  "XUEGOD-XUE_GOD_COUNTDOWN_CALENDAR.title": "Gaokao Countdown Board",
+  "XUEGOD-XUE_GOD_COUNTDOWN_CALENDAR.description": "At the start of your first turn each combat, gain 1 [gold]Energy[/gold] and 1 [gold]Pressure[/gold].",
+  "XUEGOD-XUE_GOD_COUNTDOWN_CALENDAR.flavor": "One day left until the Gaokao. Every day is a sprint.",
+
+  "XUEGOD-XUE_GOD_CLASS_BADGE.title": "Three-Good Student Award",
+  "XUEGOD-XUE_GOD_CLASS_BADGE.description": "The first time you enter [gold]Meltdown[/gold] each combat, gain 2 [gold]Strength[/gold] and 10 [gold]Block[/gold].",
+  "XUEGOD-XUE_GOD_CLASS_BADGE.flavor": "Meltdown or not, the award stays on the wall.",
+
+  "XUEGOD-XUE_GOD_CANTEEN_CARD.title": "Campus Card",
+  "XUEGOD-XUE_GOD_CANTEEN_CARD.description": "At the start of each turn, gain 1 [gold]Pressure Exempt[/gold].",
+  "XUEGOD-XUE_GOD_CANTEEN_CARD.flavor": "Beep. The tuck shop is maxed out again.",
+
+  "XUEGOD-XUE_GOD_GOLDEN_SCROLL.title": "Qingbei Guarantee Letter",
+  "XUEGOD-XUE_GOD_GOLDEN_SCROLL.description": "At the start of each turn, gain 1 [gold]Energy[/gold].\nAt the start of each combat, gain 2 [gold]Pressure[/gold].",
+  "XUEGOD-XUE_GOD_GOLDEN_SCROLL.flavor": "The backup plan is ready, but every step still carries the pressure.",
+
+  "XUEGOD-XUE_GOD_TOP_STUDENT_NOTES.title": "Top Student's Notes",
+  "XUEGOD-XUE_GOD_TOP_STUDENT_NOTES.description": "The first time you gain [gold]Pressure[/gold] each combat, gain 5 [gold]Block[/gold] and draw 1 card.",
+  "XUEGOD-XUE_GOD_TOP_STUDENT_NOTES.flavor": "The first page reads: pressure is conserved, it just changes who carries it."
+}

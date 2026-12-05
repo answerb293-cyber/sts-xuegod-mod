@@ -1,0 +1,247 @@
+﻿{
+  "XUEGOD-XUE_GOD_STRIKE.title": "鸟喷",
+  "XUEGOD-XUE_GOD_STRIKE.description": "造成 {Damage:diff()} 点伤害。",
+
+  "XUEGOD-XUE_GOD_DEFEND.title": "格挡",
+  "XUEGOD-XUE_GOD_DEFEND.description": "获得 {Block:diff()} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_FIERCE.title": "凶恶",
+  "XUEGOD-XUE_GOD_FIERCE.description": "给予目标 2 层[gold]易伤[/gold]。",
+
+  "XUEGOD-XUE_GOD_PRESSURE.title": "压力着你",
+  "XUEGOD-XUE_GOD_PRESSURE.description": "[gold]透支[/gold]：获得 {Energy:energyIcons()}，获得 2 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_INNER_ROLL.title": "内卷",
+  "XUEGOD-XUE_GOD_INNER_ROLL.description": "造成 {Damage:diff()} 点伤害。\n回合结束时若此牌仍在手牌中，获得 1 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_BLAME.title": "都怪钿哥",
+  "XUEGOD-XUE_GOD_BLAME.description": "对所有敌人造成 {Damage:diff()} 点伤害。\n[gold]甩锅[/gold]：移除至多 {IfUpgraded:show:2|1} 层[gold]压力[/gold]，每移除 1 层，给予所有敌人 1 层[gold]虚弱[/gold]。",
+
+  "XUEGOD-XUE_GOD_DRILL.title": "刷题",
+  "XUEGOD-XUE_GOD_DRILL.description": "造成 {Damage:diff()} 点伤害。\n若你有[gold]压力[/gold]，抽 {Cards:diff()} 张牌。",
+
+  "XUEGOD-XUE_GOD_CRAM_HOMEWORK.title": "通宵补作业",
+  "XUEGOD-XUE_GOD_CRAM_HOMEWORK.description": "[gold]透支[/gold]：造成 {Damage:diff()} 点伤害，获得 1 层[gold]压力[/gold]。\n[gold]破防[/gold]时透支失效，只造成一半伤害。",
+
+  "XUEGOD-XUE_GOD_WHATEVER.title": "那咋啦",
+  "XUEGOD-XUE_GOD_WHATEVER.description": "获得 {Block:diff()} 点[gold]格挡[/gold]，给予目标 {IfUpgraded:show:2|1} 层[gold]易伤[/gold]。\n若你有[gold]压力[/gold]，移除 1 层并获得 3 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_UNNOTICED.title": "无人在意",
+  "XUEGOD-XUE_GOD_UNNOTICED.description": "获得 {Block:diff()} 点[gold]格挡[/gold]，抽 {Cards:diff()} 张牌。",
+
+  "XUEGOD-XUE_GOD_SLACK_OFF.title": "摸鱼",
+  "XUEGOD-XUE_GOD_SLACK_OFF.description": "[gold]甩锅[/gold]：移除至多 {IfUpgraded:show:3|2} 层[gold]压力[/gold]，每移除 1 层获得 4 点[gold]格挡[/gold]；\n一层都没移除时改为获得 {IfUpgraded:show:7|5} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_COFFEE_BOOST.title": "咖啡续命",
+  "XUEGOD-XUE_GOD_COFFEE_BOOST.description": "抽 {Cards:diff()} 张牌。{IfUpgraded:show:|获得 1 层[gold]压力[/gold]。}",
+
+  "XUEGOD-XUE_GOD_FEAST.title": "狂宴",
+  "XUEGOD-XUE_GOD_FEAST.description": "造成 {Damage:diff()} 点伤害。\n若[gold]斩杀[/gold]，回复 {IfUpgraded:show:8|5} 点生命。",
+
+  "XUEGOD-XUE_GOD_HIGH_PRESSURE_STRIKE.title": "高压反击",
+  "XUEGOD-XUE_GOD_HIGH_PRESSURE_STRIKE.description": "造成 {Damage:diff()} 点伤害。\n你每有 1 层[gold]压力[/gold]，额外造成 {IfUpgraded:show:4|3} 点伤害。",
+
+  "XUEGOD-XUE_GOD_BLAME_STORM.title": "甩锅大会",
+  "XUEGOD-XUE_GOD_BLAME_STORM.description": "[gold]甩锅[/gold]：移除所有[gold]压力[/gold]；\n每移除 1 层，抽 1 张牌并对随机敌人造成 {IfUpgraded:show:6|4} 点伤害。",
+
+  "XUEGOD-XUE_GOD_ALL_NIGHTER.title": "熬夜冲刺",
+  "XUEGOD-XUE_GOD_ALL_NIGHTER.description": "[gold]爆肝[/gold]：本回合你打出的下 {IfUpgraded:show:2|1} 张攻击牌伤害翻倍，获得 2 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_GRIND.title": "卷狗",
+  "XUEGOD-XUE_GOD_GRIND.description": "每回合开始时随机：抽 1 张牌，或获得 1 点能量。",
+
+  "XUEGOD-XUE_GOD_STEADY_NERVES.title": "稳如老狗",
+  "XUEGOD-XUE_GOD_STEADY_NERVES.description": "每当你获得或失去[gold]压力[/gold]时，获得 {IfUpgraded:show:4|3} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_GAOKAO_FINISHER.title": "高考终局",
+  "XUEGOD-XUE_GOD_GAOKAO_FINISHER.description": "[gold]甩锅[/gold]：移除所有[gold]压力[/gold]，对所有敌人造成 {Damage:diff()} 点伤害；\n每移除 1 层额外造成 {IfUpgraded:show:9|7} 点伤害并获得 1 点能量（至多 3 点）。",
+
+  "XUEGOD-XUE_GOD_BIRD_BABY.title": "小鸟，宝贝",
+  "XUEGOD-XUE_GOD_BIRD_BABY.description": "给予所有敌人 {IfUpgraded:show:3|2} 层[gold]虚弱[/gold]。\n下回合你因[gold]压力[/gold]失去的能量减少 {IfUpgraded:show:3|2} 点。",
+
+  "XUEGOD-XUE_GOD_FORM.title": "学神形态",
+  "XUEGOD-XUE_GOD_FORM.description": "每回合开始时获得 2 层[gold]压力[/gold]，且[gold]压力[/gold]不再扣除你的能量。",
+
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER.title": "抗压之王",
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER.description": "你的[gold]压力上限[/gold]提高 {IfUpgraded:show:3|2} 层；\n回合结束时，每有 1 层[gold]压力[/gold]获得 {IfUpgraded:show:3|2} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-DAYDREAM.title": "走神",
+  "XUEGOD-DAYDREAM.description": "[gold]保留[/gold]、[gold]消耗[/gold]。\n回合结束时若此牌仍在手牌中，失去 3 点生命。",
+
+  "XUEGOD-XUE_GOD_POP_QUIZ.title": "突击测验",
+  "XUEGOD-XUE_GOD_POP_QUIZ.description": "造成 {Damage:diff()} 点伤害 2 次。\n若目标有[gold]易伤[/gold]，抽 {Cards:diff()} 张牌。",
+
+  "XUEGOD-XUE_GOD_STUDY_GROUP.title": "学习小组",
+  "XUEGOD-XUE_GOD_STUDY_GROUP.description": "获得 {Block:diff()} 点[gold]格挡[/gold]，获得 1 层[gold]压力[/gold]，抽 {Cards:diff()} 张牌。",
+
+  "XUEGOD-XUE_GOD_GROUP_CHAT.title": "班级群",
+  "XUEGOD-XUE_GOD_GROUP_CHAT.description": "[gold]甩锅[/gold]：移除至多 {IfUpgraded:show:3|2} 层[gold]压力[/gold]；\n每移除 1 层，给予所有敌人 1 层[gold]虚弱[/gold]。",
+
+  "XUEGOD-XUE_GOD_MOCK_EXAM.title": "模拟考",
+  "XUEGOD-XUE_GOD_MOCK_EXAM.description": "造成 {Damage:diff()} 点伤害。\n你每有 1 层[gold]压力[/gold]，额外造成 {IfUpgraded:show:4|3} 点伤害。",
+
+  "XUEGOD-XUE_GOD_CRAM_SESSION.title": "通宵自习",
+  "XUEGOD-XUE_GOD_CRAM_SESSION.description": "每当你获得[gold]压力[/gold]，抽 1 张牌（每回合至多 2 次）。",
+
+  "XUEGOD-XUE_GOD_NIGHT_RUN.title": "夜跑",
+  "XUEGOD-XUE_GOD_NIGHT_RUN.description": "造成 {Damage:diff()} 点伤害 3 次，获得 2 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_SCHOLARSHIP.title": "奖学金",
+  "XUEGOD-XUE_GOD_SCHOLARSHIP.description": "每当你移除[gold]压力[/gold]，获得 1 点能量（每回合至多 2 次）。",
+
+  "XUEGOD-XUE_GOD_CHALK_SNIPE.title": "粉笔头精准打击",
+  "XUEGOD-XUE_GOD_CHALK_SNIPE.description": "造成 {Damage:diff()} 点伤害。\n若本回合这是你打出的第一张攻击牌，额外造成 {IfUpgraded:show:4|3} 点伤害。",
+
+  "XUEGOD-XUE_GOD_FIVE_THREE_SMASH.title": "五三砸脸",
+  "XUEGOD-XUE_GOD_FIVE_THREE_SMASH.description": "造成 {Damage:diff()} 点伤害。\n若你有[gold]压力[/gold]，或目标有[gold]易伤[/gold]，获得 {Block:diff()} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_COPY_ANSWER.title": "抄答案",
+  "XUEGOD-XUE_GOD_COPY_ANSWER.description": "[gold]甩锅[/gold]：造成 {Damage:diff()} 点伤害。\n若你有[gold]压力[/gold]，移除 1 层并额外造成 {IfUpgraded:show:5|4} 点伤害。",
+
+  "XUEGOD-XUE_GOD_DESK_SHIELD.title": "课桌挡板",
+  "XUEGOD-XUE_GOD_DESK_SHIELD.description": "获得 {Block:diff()} 点[gold]格挡[/gold]。\n若你有[gold]压力[/gold]，额外获得 {IfUpgraded:show:4|3} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_FAKE_SICK.title": "装病请假",
+  "XUEGOD-XUE_GOD_FAKE_SICK.description": "获得 {Block:diff()} 点[gold]格挡[/gold]，给予目标 {IfUpgraded:show:2|1} 层[gold]虚弱[/gold]。",
+
+  "XUEGOD-XUE_GOD_TEXTBOOK_FORTRESS.title": "书山掩体",
+  "XUEGOD-XUE_GOD_TEXTBOOK_FORTRESS.description": "获得 {Block:diff()} 点[gold]格挡[/gold]。\n下回合因[gold]压力[/gold]失去的能量减少 {IfUpgraded:show:2|1} 点。",
+
+  "XUEGOD-XUE_GOD_RED_PEN_MARK.title": "红笔批改",
+  "XUEGOD-XUE_GOD_RED_PEN_MARK.description": "造成 {Damage:diff()} 点伤害，给予目标 {IfUpgraded:show:2|1} 层[gold]易伤[/gold]。",
+
+  "XUEGOD-XUE_GOD_COLD_CALL.title": "点名抽背",
+  "XUEGOD-XUE_GOD_COLD_CALL.description": "造成 {Damage:diff()} 点伤害，给予目标 {IfUpgraded:show:2|1} 层[gold]虚弱[/gold]。\n若你有[gold]压力[/gold]，获得 {IfUpgraded:show:4|3} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_GRADE_NOTICE.title": "年级通告",
+  "XUEGOD-XUE_GOD_GRADE_NOTICE.description": "获得 {Block:diff()} 点[gold]格挡[/gold]，给予所有敌人 {IfUpgraded:show:2|1} 层[gold]易伤[/gold]。",
+
+  "XUEGOD-XUE_GOD_ENERGY_DRINK.title": "红牛灌顶",
+  "XUEGOD-XUE_GOD_ENERGY_DRINK.description": "[gold]透支[/gold]：获得 {Energy:energyIcons()}，获得 1 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_ERROR_NOTEBOOK.title": "翻错题本",
+  "XUEGOD-XUE_GOD_ERROR_NOTEBOOK.description": "抽 {Cards:diff()} 张牌。\n若你有[gold]压力[/gold]，额外抽 1 张牌。",
+
+  "XUEGOD-XUE_GOD_PASS_NOTE.title": "传纸条",
+  "XUEGOD-XUE_GOD_PASS_NOTE.description": "[gold]透支[/gold]：使一名队友获得 {Energy:energyIcons()}并抽 1 张牌；你获得 1 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_LEND_HOMEWORK.title": "借作业抄",
+  "XUEGOD-XUE_GOD_LEND_HOMEWORK.description": "[gold]甩锅[/gold]：使一名队友获得 {Block:diff()} 点[gold]格挡[/gold]并抽 {Cards:diff()} 张牌。\n若你有[gold]压力[/gold]，移除 1 层。",
+
+  "XUEGOD-XUE_GOD_FINAL_QUESTION.title": "压轴大题",
+  "XUEGOD-XUE_GOD_FINAL_QUESTION.description": "造成 {Damage:diff()} 点伤害。\n[gold]甩锅[/gold]：移除至多 2 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_SEA_OF_QUESTIONS.title": "题海战术",
+  "XUEGOD-XUE_GOD_SEA_OF_QUESTIONS.description": "消耗你所有剩余能量。\n对所有敌人造成 {Damage:diff()} 点伤害 X 次。",
+
+  "XUEGOD-XUE_GOD_SPRINT_PAPER.title": "押题冲刺",
+  "XUEGOD-XUE_GOD_SPRINT_PAPER.description": "[gold]保留[/gold]。\n造成 {Damage:diff()} 点伤害；若你有至少 3 层[gold]压力[/gold]，改为攻击 2 次。",
+
+  "XUEGOD-XUE_GOD_BACK_ROW_AMBUSH.title": "后排突袭",
+  "XUEGOD-XUE_GOD_BACK_ROW_AMBUSH.description": "[gold]甩锅[/gold]：造成 {Damage:diff()} 点伤害；\n移除至多 2 层[gold]压力[/gold]，每移除 1 层获得 1 点能量。",
+
+  "XUEGOD-XUE_GOD_FULL_MARK_SWEEP.title": "满分横扫",
+  "XUEGOD-XUE_GOD_FULL_MARK_SWEEP.description": "[gold]透支[/gold]：对所有敌人造成 {Damage:diff()} 点伤害并给予 {IfUpgraded:show:2|1} 层[gold]虚弱[/gold]，获得 1 层[gold]压力[/gold]。\n[gold]破防[/gold]时透支失效，只造成 {IfUpgraded:show:13|10} 点伤害。",
+
+  "XUEGOD-XUE_GOD_DEEP_BREATH.title": "深呼吸",
+  "XUEGOD-XUE_GOD_DEEP_BREATH.description": "[gold]保留[/gold]。\n[gold]甩锅[/gold]：获得 {Block:diff()} 点[gold]格挡[/gold]，移除至多 {IfUpgraded:show:3|2} 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_CHEAT_SHEET.title": "小抄",
+  "XUEGOD-XUE_GOD_CHEAT_SHEET.description": "[gold]透支[/gold]：抽 {Cards:diff()} 张牌，获得 1 点能量，获得 2 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_SKIP_PE.title": "体活课自习",
+  "XUEGOD-XUE_GOD_SKIP_PE.description": "获得 {Block:diff()} 点[gold]格挡[/gold]；你每有 1 层[gold]压力[/gold]，额外获得 {IfUpgraded:show:5|4} 点[gold]格挡[/gold]。\n获得 {IfUpgraded:show:2|1} 层[gold]免压[/gold]。",
+
+  "XUEGOD-XUE_GOD_GROUP_STUDY.title": "联考互助",
+  "XUEGOD-XUE_GOD_GROUP_STUDY.description": "[gold]甩锅[/gold]：使一名队友获得 {Block:diff()} 点[gold]格挡[/gold]和 {Energy:energyIcons()}，\n移除你至多 2 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_LATE_NIGHT_LAMP.title": "台灯微光",
+  "XUEGOD-XUE_GOD_LATE_NIGHT_LAMP.description": "回合结束时，若你有[gold]压力[/gold]，对所有敌人造成 {IfUpgraded:show:6|4} 点伤害；\n若你有至少 3 层[gold]压力[/gold]，伤害翻倍。",
+
+  "XUEGOD-XUE_GOD_REVIEW_PLAN.title": "复习计划",
+  "XUEGOD-XUE_GOD_REVIEW_PLAN.description": "每回合开始时获得 1 层[gold]免压[/gold]。",
+
+  "XUEGOD-XUE_GOD_BLAME_ART.title": "甩锅大师",
+  "XUEGOD-XUE_GOD_BLAME_ART.description": "每当你主动移除[gold]压力[/gold]，每移除 1 层对所有敌人造成 {IfUpgraded:show:5|3} 点伤害。",
+
+  "XUEGOD-XUE_GOD_MODEL_ANSWER.title": "标准答案",
+  "XUEGOD-XUE_GOD_MODEL_ANSWER.description": "造成 {Damage:diff()} 点伤害。\n若你处于[gold]破防[/gold]或拥有至少 4 层[gold]压力[/gold]，额外造成 {IfUpgraded:show:24|18} 点伤害，并移除所有[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_SCRAWL_NOTES.title": "狂抄板书",
+  "XUEGOD-XUE_GOD_SCRAWL_NOTES.description": "[gold]透支[/gold]：抽 {Cards:diff()} 张牌，获得 2 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_HONOR_WALL.title": "奖状护体",
+  "XUEGOD-XUE_GOD_HONOR_WALL.description": "你的手牌中每有 1 张牌，获得 {Block:diff()} 点[gold]格挡[/gold]。\n若你有[gold]压力[/gold]，获得 {IfUpgraded:show:2|1} 层[gold]免压[/gold]。",
+
+  "XUEGOD-XUE_GOD_LAST_BELL.title": "终考铃声",
+  "XUEGOD-XUE_GOD_LAST_BELL.description": "[gold]透支[/gold]：获得 3 点能量，本回合你的下 1 张攻击牌伤害翻倍，获得 3 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_FRESH_SEMESTER.title": "新学期新气象",
+  "XUEGOD-XUE_GOD_FRESH_SEMESTER.description": "[gold]甩锅[/gold]：移除所有[gold]压力[/gold]并解除[gold]破防[/gold]；\n每移除 1 层，回复 {IfUpgraded:show:4|3} 点生命并获得 {IfUpgraded:show:5|4} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_EXAM_LEAK.title": "考前泄题",
+  "XUEGOD-XUE_GOD_EXAM_LEAK.description": "[gold]透支[/gold]：给予所有敌人 {IfUpgraded:show:3|2} 层[gold]易伤[/gold]和 {IfUpgraded:show:3|2} 层[gold]虚弱[/gold]，获得 1 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_TOP_STUDENT_AURA.title": "全班抄我",
+  "XUEGOD-XUE_GOD_TOP_STUDENT_AURA.description": "[gold]透支[/gold]：使一名队友获得 {Energy:energyIcons()}、{Block:diff()} 点[gold]格挡[/gold]并抽 2 张牌；你获得 2 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_STEADY_MIND.title": "考场定心丸",
+  "XUEGOD-XUE_GOD_STEADY_MIND.description": "[gold]保留[/gold]。\n获得 {Block:diff()} 点[gold]格挡[/gold]；获得 {IfUpgraded:show:4|3} 层[gold]免压[/gold]。",
+
+  "XUEGOD-XUE_GOD_RANK_ONE.title": "年级第一",
+  "XUEGOD-XUE_GOD_RANK_ONE.description": "每回合开始时，若你有[gold]压力[/gold]，获得 {IfUpgraded:show:3|2} 点[gold]力量[/gold]。",
+
+  "XUEGOD-XUE_GOD_TIME_MANAGEMENT.title": "时间管理大师",
+  "XUEGOD-XUE_GOD_TIME_MANAGEMENT.description": "你的[gold]压力上限[/gold]提高 2 层。\n每回合首次主动移除[gold]压力[/gold]时，抽 2 张牌并获得 1 点能量。",
+
+  "XUEGOD-XUE_GOD_DEADLINE_DASH.title": "卡点交卷",
+  "XUEGOD-XUE_GOD_DEADLINE_DASH.description": "造成 {Damage:diff()} 点伤害。\n若你打出时剩余能量为 0，改为造成 {IfUpgraded:show:17|13} 点伤害。",
+
+  "XUEGOD-XUE_GOD_PENALTY_COPY.title": "罚抄十遍",
+  "XUEGOD-XUE_GOD_PENALTY_COPY.description": "[gold]透支[/gold]：造成 {Damage:diff()} 点伤害 3 次，获得 1 层[gold]压力[/gold]。\n[gold]破防[/gold]时改为 2 次，且不获得压力。",
+
+  "XUEGOD-XUE_GOD_DESK_SLAM.title": "拍案而起",
+  "XUEGOD-XUE_GOD_DESK_SLAM.description": "造成 {Damage:diff()} 点伤害，给予目标 {IfUpgraded:show:3|2} 层[gold]易伤[/gold]，获得 {Block:diff()} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_RED_TEA.title": "冰红茶",
+  "XUEGOD-XUE_GOD_RED_TEA.description": "回复 {IfUpgraded:show:9|6} 点生命，获得 1 点能量，抽 1 张牌。",
+
+  "XUEGOD-XUE_GOD_CLASS_MONITOR.title": "班长镇场",
+  "XUEGOD-XUE_GOD_CLASS_MONITOR.description": "获得 {Block:diff()} 点[gold]格挡[/gold]，给予所有敌人 {IfUpgraded:show:2|1} 层[gold]虚弱[/gold]。",
+
+  "XUEGOD-XUE_GOD_EMERGENCY_LEAVE.title": "紧急请假条",
+  "XUEGOD-XUE_GOD_EMERGENCY_LEAVE.description": "[gold]保留[/gold]、[gold]消耗[/gold]。\n[gold]甩锅[/gold]：移除所有[gold]压力[/gold]，获得 {Block:diff()} 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_EXTRA_CREDIT.title": "附加题",
+  "XUEGOD-XUE_GOD_EXTRA_CREDIT.description": "[gold]透支[/gold]：获得 {Energy:energyIcons()}，抽 1 张牌，获得 2 层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_SEAT_SWAP.title": "换同桌",
+  "XUEGOD-XUE_GOD_SEAT_SWAP.description": "你与所选队友各获得 {Block:diff()} 点[gold]格挡[/gold]并各抽 1 张牌；你获得 {IfUpgraded:show:2|1} 层[gold]免压[/gold]。",
+
+  "XUEGOD-XUE_GOD_IRON_WILL.title": "抗压体质",
+  "XUEGOD-XUE_GOD_IRON_WILL.description": "每回合开始时获得 {IfUpgraded:show:5|3} 点[gold]格挡[/gold]；若你有[gold]压力[/gold]，改为双倍。",
+
+  "XUEGOD-XUE_GOD_RELAXED_RHYTHM.title": "松弛感",
+  "XUEGOD-XUE_GOD_RELAXED_RHYTHM.description": "回合结束时，若你没有[gold]压力[/gold]，下回合开始时获得 1 点能量并抽 1 张牌。",
+
+  "XUEGOD-XUE_GOD_ALL_IN_EXAM.title": "背水一战",
+  "XUEGOD-XUE_GOD_ALL_IN_EXAM.description": "消耗你所有剩余能量。\n获得 {Block:diff()} 点[gold]格挡[/gold] X 次，抽 X 张牌，并获得 X 层[gold]免压[/gold]。",
+  "XUEGOD-XUE_GOD_WRONG_BOOK_STRIKE.title": "错题滚雪球",
+  "XUEGOD-XUE_GOD_WRONG_BOOK_STRIKE.description": "造成 {Damage:diff()} 点伤害。\n本场战斗中，每次抽到这张牌，其伤害永久 +6（升级后 +10）。",
+  "XUEGOD-XUE_GOD_QUESTION_CHAIN.title": "连环压轴",
+  "XUEGOD-XUE_GOD_QUESTION_CHAIN.description": "造成 {Damage:diff()} 点伤害。\n打出后，本场战斗中你所有「连环压轴」的伤害 +2（升级后 +3）；打出时若拥有[gold]压力[/gold]，额外 +1。",
+  "XUEGOD-XUE_GOD_MENTAL_STORM.title": "考场开悟",
+  "XUEGOD-XUE_GOD_MENTAL_STORM.description": "造成 {Damage:diff()} 点伤害。\n本场战斗中，每流转 1 层[gold]压力[/gold]（获得或主动清除，还债自动扣的不算），此牌额外造成 2（升级后 3）点伤害。",
+  "XUEGOD-XUE_GOD_PAST_PAPER_ARCHIVE.title": "真题汇编",
+  "XUEGOD-XUE_GOD_PAST_PAPER_ARCHIVE.description": "造成 {Damage:diff()} 点伤害。\n若斩杀非爪牙敌人，本局游戏中此牌的基础伤害永久 +4（升级后 +6）。\n[gold]消耗[/gold]。",
+  "XUEGOD-XUE_GOD_NOTES_ARCHIVE.title": "传家笔记",
+  "XUEGOD-XUE_GOD_NOTES_ARCHIVE.description": "获得 {Block:diff()} 点[gold]格挡[/gold]。\n本局游戏中此牌的基础格挡永久 +3（升级后 +4）；打出时若拥有[gold]压力[/gold]，额外 +1。\n[gold]消耗[/gold]。",
+  "XUEGOD-XUE_GOD_EXTRA_PRACTICE.title": "无限刷题",
+  "XUEGOD-XUE_GOD_EXTRA_PRACTICE.description": "造成 {Damage:diff()} 点伤害。\n可无限升级：第 n 次升级额外造成（3 + n）点伤害。",
+  "XUEGOD-XUE_GOD_FLOW_STATE.title": "心流状态",
+  "XUEGOD-XUE_GOD_FLOW_STATE.description": "每当你从没有[gold]压力[/gold]变为拥有[gold]压力[/gold]，抽 2 张牌。",
+  "XUEGOD-XUE_GOD_QUICK_REVIEW.title": "速览考点",
+  "XUEGOD-XUE_GOD_QUICK_REVIEW.description": "造成 {Damage:diff()} 点伤害。\n若目标拥有[gold]易伤[/gold]，获得 1 点能量并抽 1 张牌。",
+  "XUEGOD-XUE_GOD_TEAR_PAPER.title": "撕卷子",
+  "XUEGOD-XUE_GOD_TEAR_PAPER.description": "选择并[gold]消耗[/gold]手牌中 1 张牌（升级后至多 2 张）。\n每成功消耗 1 张，获得 {Block:diff()} 点[gold]格挡[/gold]并抽 1 张牌。"
+}

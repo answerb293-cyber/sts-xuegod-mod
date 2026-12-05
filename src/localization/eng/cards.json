@@ -1,0 +1,247 @@
+﻿{
+  "XUEGOD-XUE_GOD_STRIKE.title": "Bird Spit",
+  "XUEGOD-XUE_GOD_STRIKE.description": "Deal {Damage:diff()} damage.",
+
+  "XUEGOD-XUE_GOD_DEFEND.title": "Defend",
+  "XUEGOD-XUE_GOD_DEFEND.description": "Gain {Block:diff()} [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_FIERCE.title": "Ferocious",
+  "XUEGOD-XUE_GOD_FIERCE.description": "Apply 2 [gold]Vulnerable[/gold] to the target.",
+
+  "XUEGOD-XUE_GOD_PRESSURE.title": "Under Pressure",
+  "XUEGOD-XUE_GOD_PRESSURE.description": "[gold]Overdraft[/gold]: gain {Energy:energyIcons()} and 2 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_INNER_ROLL.title": "Rat Race",
+  "XUEGOD-XUE_GOD_INNER_ROLL.description": "Deal {Damage:diff()} damage.\nAt the end of your turn, if this card is in your hand, gain 1 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_BLAME.title": "Blame Brother Dian",
+  "XUEGOD-XUE_GOD_BLAME.description": "Deal {Damage:diff()} damage to ALL enemies.\n[gold]Blame-Shift[/gold]: remove up to {IfUpgraded:show:2|1} [gold]Pressure[/gold]; for each stack removed, apply 1 [gold]Weak[/gold] to ALL enemies.",
+
+  "XUEGOD-XUE_GOD_DRILL.title": "Drilling Problems",
+  "XUEGOD-XUE_GOD_DRILL.description": "Deal {Damage:diff()} damage.\nIf you have [gold]Pressure[/gold], draw {Cards:diff()} card(s).",
+
+  "XUEGOD-XUE_GOD_CRAM_HOMEWORK.title": "All-Nighter Homework",
+  "XUEGOD-XUE_GOD_CRAM_HOMEWORK.description": "[gold]Overdraft[/gold]: deal {Damage:diff()} damage and gain 1 [gold]Pressure[/gold].\nWhile [gold]Meltdown[/gold], only half damage.",
+
+  "XUEGOD-XUE_GOD_WHATEVER.title": "Whatever",
+  "XUEGOD-XUE_GOD_WHATEVER.description": "Gain {Block:diff()} [gold]Block[/gold] and apply {IfUpgraded:show:2|1} [gold]Vulnerable[/gold].\nIf you have [gold]Pressure[/gold], remove 1 stack and gain 3 more [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_UNNOTICED.title": "Nobody Cares",
+  "XUEGOD-XUE_GOD_UNNOTICED.description": "Gain {Block:diff()} [gold]Block[/gold]. Draw {Cards:diff()} card(s).",
+
+  "XUEGOD-XUE_GOD_SLACK_OFF.title": "Slacking Off",
+  "XUEGOD-XUE_GOD_SLACK_OFF.description": "[gold]Blame-Shift[/gold]: remove up to {IfUpgraded:show:3|2} [gold]Pressure[/gold], gaining 4 [gold]Block[/gold] per stack removed.\nIf none were removed, gain {IfUpgraded:show:7|5} [gold]Block[/gold] instead.",
+
+  "XUEGOD-XUE_GOD_COFFEE_BOOST.title": "Coffee IV",
+  "XUEGOD-XUE_GOD_COFFEE_BOOST.description": "Draw {Cards:diff()} card(s).{IfUpgraded:show:| Gain 1 [gold]Pressure[/gold].}",
+
+  "XUEGOD-XUE_GOD_FEAST.title": "Feast",
+  "XUEGOD-XUE_GOD_FEAST.description": "Deal {Damage:diff()} damage.\nIf this kills the enemy, heal {IfUpgraded:show:8|5} HP.",
+
+  "XUEGOD-XUE_GOD_HIGH_PRESSURE_STRIKE.title": "High-Pressure Counter",
+  "XUEGOD-XUE_GOD_HIGH_PRESSURE_STRIKE.description": "Deal {Damage:diff()} damage.\nDeal {IfUpgraded:show:4|3} additional damage for each [gold]Pressure[/gold] you have.",
+
+  "XUEGOD-XUE_GOD_BLAME_STORM.title": "Blame-Storm Meeting",
+  "XUEGOD-XUE_GOD_BLAME_STORM.description": "[gold]Blame-Shift[/gold]: remove all [gold]Pressure[/gold].\nFor each stack removed, draw 1 card and deal {IfUpgraded:show:6|4} damage to a random enemy.",
+
+  "XUEGOD-XUE_GOD_ALL_NIGHTER.title": "All-Nighter Sprint",
+  "XUEGOD-XUE_GOD_ALL_NIGHTER.description": "[gold]Burst[/gold]: your next {IfUpgraded:show:2|1} Attack(s) this turn deal double damage. Gain 2 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_GRIND.title": "Grindhound",
+  "XUEGOD-XUE_GOD_GRIND.description": "At the start of each turn, randomly draw 1 card or gain 1 Energy.",
+
+  "XUEGOD-XUE_GOD_STEADY_NERVES.title": "Nerves of Steel",
+  "XUEGOD-XUE_GOD_STEADY_NERVES.description": "Whenever you gain or lose [gold]Pressure[/gold], gain {IfUpgraded:show:4|3} [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_GAOKAO_FINISHER.title": "Gaokao Finisher",
+  "XUEGOD-XUE_GOD_GAOKAO_FINISHER.description": "[gold]Blame-Shift[/gold]: remove all [gold]Pressure[/gold] and deal {Damage:diff()} damage to ALL enemies.\nFor each stack removed, deal {IfUpgraded:show:9|7} more damage and gain 1 Energy (up to 3).",
+
+  "XUEGOD-XUE_GOD_BIRD_BABY.title": "Little Bird, Baby",
+  "XUEGOD-XUE_GOD_BIRD_BABY.description": "Apply {IfUpgraded:show:3|2} [gold]Weak[/gold] to ALL enemies.\nNext turn, lose {IfUpgraded:show:3|2} less Energy from [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_FORM.title": "XueGod Form",
+  "XUEGOD-XUE_GOD_FORM.description": "At the start of each turn, gain 2 [gold]Pressure[/gold].\n[gold]Pressure[/gold] no longer drains your Energy.",
+
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER.title": "Stress King",
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER.description": "Increase your [gold]Pressure Cap[/gold] by {IfUpgraded:show:3|2}.\nAt the end of your turn, gain {IfUpgraded:show:3|2} [gold]Block[/gold] for each [gold]Pressure[/gold].",
+
+  "XUEGOD-DAYDREAM.title": "Daydream",
+  "XUEGOD-DAYDREAM.description": "[gold]Retain[/gold]. [gold]Exhaust[/gold].\nAt the end of your turn, if this card is in your hand, lose 3 HP.",
+
+  "XUEGOD-XUE_GOD_POP_QUIZ.title": "Pop Quiz",
+  "XUEGOD-XUE_GOD_POP_QUIZ.description": "Deal {Damage:diff()} damage twice.\nIf the target is [gold]Vulnerable[/gold], draw {Cards:diff()} card(s).",
+
+  "XUEGOD-XUE_GOD_STUDY_GROUP.title": "Study Group",
+  "XUEGOD-XUE_GOD_STUDY_GROUP.description": "Gain {Block:diff()} [gold]Block[/gold], gain 1 [gold]Pressure[/gold], draw {Cards:diff()} card(s).",
+
+  "XUEGOD-XUE_GOD_GROUP_CHAT.title": "Class Group Chat",
+  "XUEGOD-XUE_GOD_GROUP_CHAT.description": "[gold]Blame-Shift[/gold]: remove up to {IfUpgraded:show:3|2} [gold]Pressure[/gold].\nFor each stack removed, apply 1 [gold]Weak[/gold] to ALL enemies.",
+
+  "XUEGOD-XUE_GOD_MOCK_EXAM.title": "Mock Exam",
+  "XUEGOD-XUE_GOD_MOCK_EXAM.description": "Deal {Damage:diff()} damage.\nDeal {IfUpgraded:show:4|3} additional damage for each [gold]Pressure[/gold] you have.",
+
+  "XUEGOD-XUE_GOD_CRAM_SESSION.title": "Cram Session",
+  "XUEGOD-XUE_GOD_CRAM_SESSION.description": "Whenever you gain [gold]Pressure[/gold], draw 1 card (up to 2 times per turn).",
+
+  "XUEGOD-XUE_GOD_NIGHT_RUN.title": "Night Run",
+  "XUEGOD-XUE_GOD_NIGHT_RUN.description": "Deal {Damage:diff()} damage 3 times. Gain 2 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_SCHOLARSHIP.title": "Scholarship",
+  "XUEGOD-XUE_GOD_SCHOLARSHIP.description": "Whenever you remove [gold]Pressure[/gold], gain 1 Energy (up to 2 times per turn).",
+
+  "XUEGOD-XUE_GOD_CHALK_SNIPE.title": "Chalk Snipe",
+  "XUEGOD-XUE_GOD_CHALK_SNIPE.description": "Deal {Damage:diff()} damage.\nIf this is the first Attack you play this turn, deal {IfUpgraded:show:4|3} additional damage.",
+
+  "XUEGOD-XUE_GOD_FIVE_THREE_SMASH.title": "Five-Three Smash",
+  "XUEGOD-XUE_GOD_FIVE_THREE_SMASH.description": "Deal {Damage:diff()} damage.\nIf you have [gold]Pressure[/gold] or the target is [gold]Vulnerable[/gold], gain {Block:diff()} [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_COPY_ANSWER.title": "Copy the Answers",
+  "XUEGOD-XUE_GOD_COPY_ANSWER.description": "[gold]Blame-Shift[/gold]: Deal {Damage:diff()} damage.\nIf you have [gold]Pressure[/gold], remove 1 stack and deal {IfUpgraded:show:5|4} additional damage.",
+
+  "XUEGOD-XUE_GOD_DESK_SHIELD.title": "Desk Barricade",
+  "XUEGOD-XUE_GOD_DESK_SHIELD.description": "Gain {Block:diff()} [gold]Block[/gold].\nIf you have [gold]Pressure[/gold], gain {IfUpgraded:show:4|3} additional [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_FAKE_SICK.title": "Fake Sick Day",
+  "XUEGOD-XUE_GOD_FAKE_SICK.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {IfUpgraded:show:2|1} [gold]Weak[/gold] to the target.",
+
+  "XUEGOD-XUE_GOD_TEXTBOOK_FORTRESS.title": "Textbook Fortress",
+  "XUEGOD-XUE_GOD_TEXTBOOK_FORTRESS.description": "Gain {Block:diff()} [gold]Block[/gold].\nNext turn, lose {IfUpgraded:show:2|1} less Energy from [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_RED_PEN_MARK.title": "Red Pen Mark",
+  "XUEGOD-XUE_GOD_RED_PEN_MARK.description": "Deal {Damage:diff()} damage. Apply {IfUpgraded:show:2|1} [gold]Vulnerable[/gold] to the target.",
+
+  "XUEGOD-XUE_GOD_COLD_CALL.title": "Cold Call",
+  "XUEGOD-XUE_GOD_COLD_CALL.description": "Deal {Damage:diff()} damage. Apply {IfUpgraded:show:2|1} [gold]Weak[/gold] to the target.\nIf you have [gold]Pressure[/gold], gain {IfUpgraded:show:4|3} [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_GRADE_NOTICE.title": "Grade Notice",
+  "XUEGOD-XUE_GOD_GRADE_NOTICE.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {IfUpgraded:show:2|1} [gold]Vulnerable[/gold] to ALL enemies.",
+
+  "XUEGOD-XUE_GOD_ENERGY_DRINK.title": "Energy Drink",
+  "XUEGOD-XUE_GOD_ENERGY_DRINK.description": "[gold]Overdraft[/gold]: gain {Energy:energyIcons()} and 1 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_ERROR_NOTEBOOK.title": "Error Notebook",
+  "XUEGOD-XUE_GOD_ERROR_NOTEBOOK.description": "Draw {Cards:diff()} card(s).\nIf you have [gold]Pressure[/gold], draw 1 more card.",
+
+  "XUEGOD-XUE_GOD_PASS_NOTE.title": "Pass a Note",
+  "XUEGOD-XUE_GOD_PASS_NOTE.description": "[gold]Overdraft[/gold]: an ally gains {Energy:energyIcons()} and draws 1 card. You gain 1 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_LEND_HOMEWORK.title": "Lend Homework",
+  "XUEGOD-XUE_GOD_LEND_HOMEWORK.description": "[gold]Blame-Shift[/gold]: an ally gains {Block:diff()} [gold]Block[/gold] and draws {Cards:diff()} card(s).\nIf you have [gold]Pressure[/gold], remove 1 stack.",
+
+  "XUEGOD-XUE_GOD_FINAL_QUESTION.title": "Final Question",
+  "XUEGOD-XUE_GOD_FINAL_QUESTION.description": "Deal {Damage:diff()} damage.\n[gold]Blame-Shift[/gold]: remove up to 2 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_SEA_OF_QUESTIONS.title": "Sea of Questions",
+  "XUEGOD-XUE_GOD_SEA_OF_QUESTIONS.description": "Spend all your Energy.\nDeal {Damage:diff()} damage to ALL enemies X times.",
+
+  "XUEGOD-XUE_GOD_SPRINT_PAPER.title": "Predicted Sprint",
+  "XUEGOD-XUE_GOD_SPRINT_PAPER.description": "[gold]Retain[/gold].\nDeal {Damage:diff()} damage. If you have at least 3 [gold]Pressure[/gold], hit 2 times instead.",
+
+  "XUEGOD-XUE_GOD_BACK_ROW_AMBUSH.title": "Back Row Ambush",
+  "XUEGOD-XUE_GOD_BACK_ROW_AMBUSH.description": "[gold]Blame-Shift[/gold]: deal {Damage:diff()} damage.\nRemove up to 2 [gold]Pressure[/gold]; gain 1 Energy for each stack removed.",
+
+  "XUEGOD-XUE_GOD_FULL_MARK_SWEEP.title": "Perfect Score Sweep",
+  "XUEGOD-XUE_GOD_FULL_MARK_SWEEP.description": "[gold]Overdraft[/gold]: deal {Damage:diff()} damage to ALL enemies, apply {IfUpgraded:show:2|1} [gold]Weak[/gold], and gain 1 [gold]Pressure[/gold].\nDuring [gold]Meltdown[/gold] the overdraft fails: only {IfUpgraded:show:13|10} damage.",
+
+  "XUEGOD-XUE_GOD_DEEP_BREATH.title": "Deep Breath",
+  "XUEGOD-XUE_GOD_DEEP_BREATH.description": "[gold]Retain[/gold].\n[gold]Blame-Shift[/gold]: gain {Block:diff()} [gold]Block[/gold], remove up to {IfUpgraded:show:3|2} [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_CHEAT_SHEET.title": "Cheat Sheet",
+  "XUEGOD-XUE_GOD_CHEAT_SHEET.description": "[gold]Overdraft[/gold]: draw {Cards:diff()} card(s), gain 1 Energy, and gain 2 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_SKIP_PE.title": "Skip PE Class",
+  "XUEGOD-XUE_GOD_SKIP_PE.description": "Gain {Block:diff()} [gold]Block[/gold], plus {IfUpgraded:show:5|4} more for each [gold]Pressure[/gold] you have.\nGain {IfUpgraded:show:2|1} [gold]Pressure Exempt[/gold].",
+
+  "XUEGOD-XUE_GOD_GROUP_STUDY.title": "Group Study",
+  "XUEGOD-XUE_GOD_GROUP_STUDY.description": "[gold]Blame-Shift[/gold]: an ally gains {Block:diff()} [gold]Block[/gold] and {Energy:energyIcons()}.\nRemove up to 2 of your [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_LATE_NIGHT_LAMP.title": "Late-Night Lamp",
+  "XUEGOD-XUE_GOD_LATE_NIGHT_LAMP.description": "At the end of your turn, if you have [gold]Pressure[/gold], deal {IfUpgraded:show:6|4} damage to ALL enemies.\nIf you have at least 3 [gold]Pressure[/gold], this damage is doubled.",
+
+  "XUEGOD-XUE_GOD_REVIEW_PLAN.title": "Review Plan",
+  "XUEGOD-XUE_GOD_REVIEW_PLAN.description": "At the start of each turn, gain 1 [gold]Pressure Exempt[/gold].",
+
+  "XUEGOD-XUE_GOD_BLAME_ART.title": "Blame Master",
+  "XUEGOD-XUE_GOD_BLAME_ART.description": "Whenever you actively remove [gold]Pressure[/gold], deal {IfUpgraded:show:5|3} damage to ALL enemies for each stack removed.",
+
+  "XUEGOD-XUE_GOD_MODEL_ANSWER.title": "Model Answer",
+  "XUEGOD-XUE_GOD_MODEL_ANSWER.description": "Deal {Damage:diff()} damage.\nIf you are in [gold]Meltdown[/gold] or have at least 4 [gold]Pressure[/gold], deal {IfUpgraded:show:24|18} additional damage and remove all your [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_SCRAWL_NOTES.title": "Scrawl the Board",
+  "XUEGOD-XUE_GOD_SCRAWL_NOTES.description": "[gold]Overdraft[/gold]: draw {Cards:diff()} card(s) and gain 2 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_HONOR_WALL.title": "Wall of Awards",
+  "XUEGOD-XUE_GOD_HONOR_WALL.description": "Gain {Block:diff()} [gold]Block[/gold] for each card in your hand.\nIf you have [gold]Pressure[/gold], gain {IfUpgraded:show:2|1} [gold]Pressure Exempt[/gold].",
+
+  "XUEGOD-XUE_GOD_LAST_BELL.title": "Final Bell",
+  "XUEGOD-XUE_GOD_LAST_BELL.description": "[gold]Overdraft[/gold]: gain 3 Energy. Your next Attack this turn deals double damage. Gain 3 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_FRESH_SEMESTER.title": "New Semester",
+  "XUEGOD-XUE_GOD_FRESH_SEMESTER.description": "[gold]Blame-Shift[/gold]: remove all [gold]Pressure[/gold] and end [gold]Meltdown[/gold].\nFor each stack removed, heal {IfUpgraded:show:4|3} HP and gain {IfUpgraded:show:5|4} [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_EXAM_LEAK.title": "Exam Leak",
+  "XUEGOD-XUE_GOD_EXAM_LEAK.description": "[gold]Overdraft[/gold]: apply {IfUpgraded:show:3|2} [gold]Vulnerable[/gold] and {IfUpgraded:show:3|2} [gold]Weak[/gold] to ALL enemies. Gain 1 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_TOP_STUDENT_AURA.title": "Everyone Copies Me",
+  "XUEGOD-XUE_GOD_TOP_STUDENT_AURA.description": "[gold]Overdraft[/gold]: an ally gains {Energy:energyIcons()}, {Block:diff()} [gold]Block[/gold] and draws 2 cards. You gain 2 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_STEADY_MIND.title": "Exam Calm-Down Pill",
+  "XUEGOD-XUE_GOD_STEADY_MIND.description": "[gold]Retain[/gold].\nGain {Block:diff()} [gold]Block[/gold] and {IfUpgraded:show:4|3} [gold]Pressure Exempt[/gold].",
+
+  "XUEGOD-XUE_GOD_RANK_ONE.title": "Rank One",
+  "XUEGOD-XUE_GOD_RANK_ONE.description": "At the start of each turn, if you have [gold]Pressure[/gold], gain {IfUpgraded:show:3|2} [gold]Strength[/gold].",
+
+  "XUEGOD-XUE_GOD_TIME_MANAGEMENT.title": "Time Management Master",
+  "XUEGOD-XUE_GOD_TIME_MANAGEMENT.description": "Increase your [gold]Pressure Cap[/gold] by 2.\nThe first time you actively remove [gold]Pressure[/gold] each turn, draw 2 cards and gain 1 Energy.",
+
+  "XUEGOD-XUE_GOD_DEADLINE_DASH.title": "Deadline Dash",
+  "XUEGOD-XUE_GOD_DEADLINE_DASH.description": "Deal {Damage:diff()} damage.\nIf you have 0 Energy when you play this, deal {IfUpgraded:show:17|13} damage instead.",
+
+  "XUEGOD-XUE_GOD_PENALTY_COPY.title": "Copy It Ten Times",
+  "XUEGOD-XUE_GOD_PENALTY_COPY.description": "[gold]Overdraft[/gold]: deal {Damage:diff()} damage 3 times and gain 1 [gold]Pressure[/gold].\nDuring [gold]Meltdown[/gold], hit 2 times and gain no Pressure.",
+
+  "XUEGOD-XUE_GOD_DESK_SLAM.title": "Slam the Desk",
+  "XUEGOD-XUE_GOD_DESK_SLAM.description": "Deal {Damage:diff()} damage. Apply {IfUpgraded:show:3|2} [gold]Vulnerable[/gold] to the target and gain {Block:diff()} [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_RED_TEA.title": "Iced Red Tea",
+  "XUEGOD-XUE_GOD_RED_TEA.description": "Heal {IfUpgraded:show:9|6} HP, gain 1 Energy and draw 1 card.",
+
+  "XUEGOD-XUE_GOD_CLASS_MONITOR.title": "Class Monitor",
+  "XUEGOD-XUE_GOD_CLASS_MONITOR.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {IfUpgraded:show:2|1} [gold]Weak[/gold] to ALL enemies.",
+
+  "XUEGOD-XUE_GOD_EMERGENCY_LEAVE.title": "Emergency Leave Slip",
+  "XUEGOD-XUE_GOD_EMERGENCY_LEAVE.description": "[gold]Retain[/gold]. [gold]Exhaust[/gold].\n[gold]Blame-Shift[/gold]: remove all [gold]Pressure[/gold] and gain {Block:diff()} [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_EXTRA_CREDIT.title": "Extra Credit",
+  "XUEGOD-XUE_GOD_EXTRA_CREDIT.description": "[gold]Overdraft[/gold]: gain {Energy:energyIcons()}, draw 1 card and gain 2 [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_SEAT_SWAP.title": "Swap Seats",
+  "XUEGOD-XUE_GOD_SEAT_SWAP.description": "You and the chosen ally each gain {Block:diff()} [gold]Block[/gold] and draw 1 card. You gain {IfUpgraded:show:2|1} [gold]Pressure Exempt[/gold].",
+
+  "XUEGOD-XUE_GOD_IRON_WILL.title": "Stress-Proof Body",
+  "XUEGOD-XUE_GOD_IRON_WILL.description": "At the start of each turn, gain {IfUpgraded:show:5|3} [gold]Block[/gold]. Doubled if you have [gold]Pressure[/gold].",
+
+  "XUEGOD-XUE_GOD_RELAXED_RHYTHM.title": "Relaxed Rhythm",
+  "XUEGOD-XUE_GOD_RELAXED_RHYTHM.description": "At the end of your turn, if you have no [gold]Pressure[/gold], gain 1 Energy and draw 1 card at the start of your next turn.",
+
+  "XUEGOD-XUE_GOD_ALL_IN_EXAM.title": "All-In Exam",
+  "XUEGOD-XUE_GOD_ALL_IN_EXAM.description": "Spend all your Energy.\nGain {Block:diff()} [gold]Block[/gold] X times, draw X cards and gain X [gold]Pressure Exempt[/gold].",
+  "XUEGOD-XUE_GOD_WRONG_BOOK_STRIKE.title": "Wrong-Book Snowball",
+  "XUEGOD-XUE_GOD_WRONG_BOOK_STRIKE.description": "Deal {Damage:diff()} damage.\nIn this combat, whenever this card is drawn, it permanently gains +6 damage (upgraded: +10).",
+  "XUEGOD-XUE_GOD_QUESTION_CHAIN.title": "Chained Finale",
+  "XUEGOD-XUE_GOD_QUESTION_CHAIN.description": "Deal {Damage:diff()} damage.\nAfter you play this, all your Chained Finales deal +2 damage this combat (upgraded: +3). If you have [gold]Pressure[/gold], +1 more.",
+  "XUEGOD-XUE_GOD_MENTAL_STORM.title": "Exam-Hall Epiphany",
+  "XUEGOD-XUE_GOD_MENTAL_STORM.description": "Deal {Damage:diff()} damage.\nThis combat, for every 1 [gold]Pressure[/gold] that flowed (gained or actively cleared, not the automatic repayment), this card deals 2 more damage (upgraded: 3).",
+  "XUEGOD-XUE_GOD_PAST_PAPER_ARCHIVE.title": "Past-Paper Archive",
+  "XUEGOD-XUE_GOD_PAST_PAPER_ARCHIVE.description": "Deal {Damage:diff()} damage.\nIf this kills a non-minion enemy, this card permanently gains +4 damage for this run (upgraded: +6).\n[gold]Exhaust[/gold].",
+  "XUEGOD-XUE_GOD_NOTES_ARCHIVE.title": "Heirloom Notes",
+  "XUEGOD-XUE_GOD_NOTES_ARCHIVE.description": "Gain {Block:diff()} [gold]Block[/gold].\nThis card permanently gains +3 Block for this run (upgraded: +4); +1 more if you have [gold]Pressure[/gold].\n[gold]Exhaust[/gold].",
+  "XUEGOD-XUE_GOD_EXTRA_PRACTICE.title": "Endless Practice",
+  "XUEGOD-XUE_GOD_EXTRA_PRACTICE.description": "Deal {Damage:diff()} damage.\nCan be upgraded indefinitely: the n-th upgrade adds (3 + n) damage.",
+  "XUEGOD-XUE_GOD_FLOW_STATE.title": "Flow State",
+  "XUEGOD-XUE_GOD_FLOW_STATE.description": "Whenever you go from no [gold]Pressure[/gold] to having [gold]Pressure[/gold], draw 2 cards.",
+  "XUEGOD-XUE_GOD_QUICK_REVIEW.title": "Quick Review",
+  "XUEGOD-XUE_GOD_QUICK_REVIEW.description": "Deal {Damage:diff()} damage.\nIf the target has [gold]Vulnerable[/gold], gain 1 Energy and draw 1 card.",
+  "XUEGOD-XUE_GOD_TEAR_PAPER.title": "Tear the Paper",
+  "XUEGOD-XUE_GOD_TEAR_PAPER.description": "Choose and [gold]Exhaust[/gold] 1 card in your hand (up to 2 when upgraded).\nFor each card exhausted, gain {Block:diff()} [gold]Block[/gold] and draw 1 card."
+}

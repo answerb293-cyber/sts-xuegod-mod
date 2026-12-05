@@ -1,0 +1,54 @@
+﻿{
+  "XUEGOD-XUE_GOD_PRESSURE_POWER.title": "压力",
+  "XUEGOD-XUE_GOD_PRESSURE_POWER.description": "能量重置后，扣除等量的能量并消去对应层数；付不起的部分结转到下回合。",
+
+  "XUEGOD-XUE_GOD_MELTDOWN_POWER.title": "破防",
+  "XUEGOD-XUE_GOD_MELTDOWN_POWER.description": "本回合无法再获得「压力」，回合结束时移除。",
+
+  "XUEGOD-XUE_GOD_PRESSURE_EXEMPT_POWER.title": "免压",
+  "XUEGOD-XUE_GOD_PRESSURE_EXEMPT_POWER.description": "下次结算「压力」时抵消部分能量扣除，触发后移除。",
+
+  "XUEGOD-XUE_GOD_STEADY_NERVES_POWER.title": "稳如老狗",
+  "XUEGOD-XUE_GOD_STEADY_NERVES_POWER.description": "每当你获得或失去「压力」，获得格挡（层数越高越多）。",
+
+  "XUEGOD-XUE_GOD_GRIND_POWER.title": "卷狗",
+  "XUEGOD-XUE_GOD_GRIND_POWER.description": "每回合开始时随机：抽 1 张牌，或获得 1 点能量。",
+
+  "XUEGOD-XUE_GOD_FORM_POWER.title": "学神形态",
+  "XUEGOD-XUE_GOD_FORM_POWER.description": "每回合开始时获得 2 层「压力」，且「压力」不再扣除你的能量。",
+
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER_POWER.title": "抗压之王",
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER_POWER.description": "「压力上限」提高；回合结束时按「压力」层数获得格挡。",
+
+  "XUEGOD-XUE_GOD_ALL_NIGHTER_POWER.title": "爆肝蓄力",
+  "XUEGOD-XUE_GOD_ALL_NIGHTER_POWER.description": "接下来打出的攻击牌伤害翻倍。",
+
+  "XUEGOD-XUE_GOD_CRAM_SESSION_POWER.title": "通宵自习",
+  "XUEGOD-XUE_GOD_CRAM_SESSION_POWER.description": "每当你获得「压力」，抽 1 张牌（每回合有次数上限）。",
+
+  "XUEGOD-XUE_GOD_SCHOLARSHIP_POWER.title": "奖学金",
+  "XUEGOD-XUE_GOD_SCHOLARSHIP_POWER.description": "每当你移除「压力」，获得 1 点能量（每回合有次数上限）。",
+
+  "XUEGOD-XUE_GOD_LATE_NIGHT_LAMP_POWER.title": "台灯微光",
+  "XUEGOD-XUE_GOD_LATE_NIGHT_LAMP_POWER.description": "回合结束时，若你有「压力」，对所有敌人造成伤害；「压力」达到 3 层时伤害翻倍。",
+
+  "XUEGOD-XUE_GOD_REVIEW_PLAN_POWER.title": "复习计划",
+  "XUEGOD-XUE_GOD_REVIEW_PLAN_POWER.description": "每回合开始时获得「免压」。",
+
+  "XUEGOD-XUE_GOD_BLAME_ART_POWER.title": "甩锅大师",
+  "XUEGOD-XUE_GOD_BLAME_ART_POWER.description": "每当你主动移除「压力」，每移除 1 层对所有敌人造成伤害。",
+
+  "XUEGOD-XUE_GOD_RANK_ONE_POWER.title": "年级第一",
+  "XUEGOD-XUE_GOD_RANK_ONE_POWER.description": "每回合开始时，若你拥有「压力」，获得力量。",
+
+  "XUEGOD-XUE_GOD_TIME_MANAGEMENT_POWER.title": "时间管理大师",
+  "XUEGOD-XUE_GOD_TIME_MANAGEMENT_POWER.description": "「压力上限」提高；每回合首次主动移除「压力」时抽牌并获得能量。",
+
+  "XUEGOD-XUE_GOD_IRON_WILL_POWER.title": "抗压体质",
+  "XUEGOD-XUE_GOD_IRON_WILL_POWER.description": "每回合开始时获得格挡；拥有「压力」时改为双倍。",
+
+  "XUEGOD-XUE_GOD_RELAXED_RHYTHM_POWER.title": "松弛感",
+  "XUEGOD-XUE_GOD_RELAXED_RHYTHM_POWER.description": "回合结束时若没有「压力」，下回合开始时获得能量并抽牌。",
+  "XUEGOD-XUE_GOD_FLOW_STATE_POWER.title": "心流状态",
+  "XUEGOD-XUE_GOD_FLOW_STATE_POWER.description": "每当[gold]压力[/gold]从 0 变为大于 0，抽 2 张牌（每层再 +2 张）。"
+}

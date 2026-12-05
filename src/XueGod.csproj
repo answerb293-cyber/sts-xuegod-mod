@@ -1,78 +1,80 @@
-<Project Sdk="Godot.NET.Sdk/4.5.1" InitialTargets="CheckDependencyPaths">
-    <Import Project=".\Sts2PathDiscovery.props" />
+<Project Sdk="Microsoft.NET.Sdk">
 
-    <PropertyGroup>
-        <TargetFramework>net9.0</TargetFramework>
-        <AssemblyName>XueGod</AssemblyName>
-        <RootNamespace>XueGod</RootNamespace>
-        <LangVersion>latest</LangVersion>
-        <ImplicitUsings>true</ImplicitUsings>
-        <Nullable>enable</Nullable>
-        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  <!--
+    纯 BaseLib 工程（ADR-0001）。
+    本文件里不出现任何绝对路径：
+      - sts2.dll / GodotSharp.dll 由 Sts2PathDiscovery.props 自动发现（Steam 注册表 / steamapps）。
+      - BaseLib.dll 由 WorkshopDiscovery.props 从创意工坊目录自动发现。
+      - 想钉死路径就复制 local.props.example 成 local.props（已 gitignore）。
+  -->
 
-        <AppOutputBase>$(MSBuildProjectDirectory)\</AppOutputBase>
-        <PathMap>$(AppOutputBase)=.\</PathMap>
-        <GodotDisabledSourceGenerators>GodotPluginsInitializer</GodotDisabledSourceGenerators>
-        <NoWarn>$(NoWarn);MSB3270</NoWarn>
-    </PropertyGroup>
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>XueGod</AssemblyName>
+    <RootNamespace>XueGod</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
+    <NoWarn>$(NoWarn);CS8618;CS8602;CS8603;CS8604</NoWarn>
 
-    <ItemGroup Condition="Exists('$(Sts2DataDir)')">
-        <Reference Include="0Harmony">
-            <HintPath>$(Sts2DataDir)/0Harmony.dll</HintPath>
-            <Private>false</Private>
-        </Reference>
-        <Reference Include="sts2">
-            <HintPath>$(Sts2DataDir)/sts2.dll</HintPath>
-            <Private>false</Private>
-        </Reference>
-    </ItemGroup>
+    <ModDirName Condition="'$(ModDirName)' == ''">XueGod</ModDirName>
+  </PropertyGroup>
 
-    <!-- Prefer local Steam Workshop BaseLib DLL when present (guaranteed runtime match), else NuGet -->
-    <ItemGroup Condition="'$(BaseLibDllPath)' != '' and Exists('$(BaseLibDllPath)')">
-        <Reference Include="BaseLib">
-            <HintPath>$(BaseLibDllPath)</HintPath>
-            <Private>false</Private>
-        </Reference>
-    </ItemGroup>
-    <ItemGroup Condition="'$(BaseLibDllPath)' == '' or !Exists('$(BaseLibDllPath)')">
-        <PackageReference Include="Alchyr.Sts2.BaseLib" Version="*" PrivateAssets="All" />
-    </ItemGroup>
+  <!-- 1) 本机私有覆盖（不进 Git，优先于自动发现） -->
+  <Import Project="$(MSBuildThisFileDirectory)local.props" Condition="Exists('$(MSBuildThisFileDirectory)local.props')" />
 
-    <ItemGroup>
-        <Compile Remove="XueGod/**" />
-        <EmbeddedResource Remove="XueGod/**" />
-        <None Include="XueGod.json" />
-        <None Include="project.godot" />
-        <None Include="export_presets.cfg" />
-        <None Include="XueGod/**" />
-    </ItemGroup>
+  <!-- 2) 游戏目录自动发现（填 Sts2Path / Sts2DataDir） -->
+  <Import Project="$(MSBuildThisFileDirectory)Sts2PathDiscovery.props" />
 
-    <Target Name="CheckDependencyPaths">
-        <Error
-            Text="Slay the Spire 2 data not found at '$(Sts2DataDir)'. Set Sts2Path in src/local.props."
-            Condition="'$(Sts2DataDir)' == '' or !Exists('$(Sts2DataDir)')" />
-    </Target>
+  <!-- 3) 创意工坊里的 BaseLib 自动发现（填 BaseLibPath） -->
+  <Import Project="$(MSBuildThisFileDirectory)WorkshopDiscovery.props" />
 
-    <Target Name="DeployToModsFolder" AfterTargets="PostBuildEvent" Condition="'$(SkipDeploy)' != 'true'">
-        <PropertyGroup>
-            <TargetModDir>$(ModsPath)$(AssemblyName)\</TargetModDir>
-        </PropertyGroup>
-        <MakeDir Directories="$(TargetModDir)" />
-        <Message Text="Deploying $(AssemblyName).dll and $(AssemblyName).json to $(TargetModDir)" Importance="high" />
-        <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(TargetModDir)" />
-        <Copy SourceFiles="$(MSBuildProjectDirectory)\$(AssemblyName).json" DestinationFolder="$(TargetModDir)" />
-        <Copy SourceFiles="$(TargetDir)$(TargetName).pdb" DestinationFolder="$(TargetModDir)" Condition="Exists('$(TargetDir)$(TargetName).pdb')" />
-    </Target>
+  <!-- 4) 部署目录：<游戏目录>\mods\XueGod（不是 %APPDATA%） -->
+  <PropertyGroup>
+    <ModDeployDir Condition="'$(ModDeployDir)' == ''">$(Sts2Path)\mods\$(ModDirName)</ModDeployDir>
+  </PropertyGroup>
 
-    <Target Name="ExportGodotPck" AfterTargets="Publish" Condition="'$(GodotPath)' != '' and Exists('$(GodotPath)') and '$(IsInnerGodotExport)' != 'true'">
-        <PropertyGroup>
-            <TargetModDir>$(ModsPath)$(AssemblyName)\</TargetModDir>
-        </PropertyGroup>
-        <MakeDir Directories="$(TargetModDir)" />
-        <Message Text="Exporting Godot .pck via $(GodotPath) -> $(TargetModDir)$(AssemblyName).pck" Importance="high" />
-        <Exec
-            WorkingDirectory="$(MSBuildProjectDirectory)"
-            Command="&quot;$(GodotPath)&quot; --headless --export-pack &quot;BasicExport&quot; &quot;$(TargetModDir)$(AssemblyName).pck&quot;"
-            EnvironmentVariables="IsInnerGodotExport=true;MSBUILDDISABLENODEREUSE=1" />
-    </Target>
+  <ItemGroup>
+    <Reference Include="sts2">
+      <HintPath>$(Sts2DataDir)\sts2.dll</HintPath>
+      <Private>false</Private>
+      <Condition>Exists('$(Sts2DataDir)\sts2.dll')</Condition>
+    </Reference>
+    <Reference Include="GodotSharp">
+      <HintPath>$(Sts2DataDir)\GodotSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(Sts2DataDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BaseLib">
+      <HintPath>$(BaseLibPath)</HintPath>
+      <Private>false</Private>
+      <Condition>Exists('$(BaseLibPath)')</Condition>
+    </Reference>
+  </ItemGroup>
+
+  <!-- 清单与本地化跟着输出走，改文案不用重新编译 -->
+  <ItemGroup>
+    <None Include="XueGod.json" CopyToOutputDirectory="PreserveNewest" />
+    <LocFiles Include="$(MSBuildProjectDirectory)\localization\**\*.json" />
+    <PortraitDocs Include="$(MSBuildProjectDirectory)\custom_portraits\**\*" />
+  </ItemGroup>
+
+  <!-- dotnet build 后自动部署（-p:SkipDeploy=true 可跳过，比如只想验证编译） -->
+  <Target Name="DeployToGame" AfterTargets="Build" Condition="'$(SkipDeploy)' != 'true' and '$(Sts2Path)' != ''">
+    <MakeDir Directories="$(ModDeployDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModDeployDir)" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\XueGod.json" DestinationFolder="$(ModDeployDir)" />
+    <Copy SourceFiles="@(LocFiles)"
+          DestinationFiles="@(LocFiles->'$(ModDeployDir)\localization\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(PortraitDocs)"
+          DestinationFiles="@(PortraitDocs->'$(ModDeployDir)\custom_portraits\%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Message Importance="high" Text="已部署 XueGod → $(ModDeployDir)" />
+  </Target>
+
 </Project>

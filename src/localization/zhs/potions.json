@@ -1,0 +1,10 @@
+{
+  "XUEGOD-XUE_GOD_ICE_BLACK_TEA_POTION.title": "冰镇冰红茶",
+  "XUEGOD-XUE_GOD_ICE_BLACK_TEA_POTION.description": "[gold]甩锅[/gold]：解除[gold]破防[/gold]并移除所有[gold]压力[/gold]，获得 8 点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_ESPRESSO_POTION.title": "浓缩黑咖啡",
+  "XUEGOD-XUE_GOD_ESPRESSO_POTION.description": "[gold]透支[/gold]：获得 3 点[gold]能量[/gold]，抽 2 张牌，获得 2 层[gold]压力[/gold]。\n[gold]破防[/gold]时能量与抽牌照常，压力不再累积。",
+
+  "XUEGOD-XUE_GOD_EXAM_AURA_POTION.title": "考神附体液",
+  "XUEGOD-XUE_GOD_EXAM_AURA_POTION.description": "获得 1 层[gold]学神形态[/gold]，获得 2 层[gold]压力[/gold]。"
+}

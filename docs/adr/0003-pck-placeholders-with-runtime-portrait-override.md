@@ -1,16 +1,17 @@
-# Ship Approved Character/Card Art in `.pck` with Optional Runtime Portrait Override
+# Bundle Placeholder Art in `.pck` with a Runtime Custom Portrait Override Folder
 
-Status: accepted (updated 2026-12-02)
+Status: accepted
 
-With friend consent secured for the selected portraits and most upcoming card art being derived from the stylized **XueGod** character persona rather than raw personal memes, we will bundle the approved character art and card portraits directly inside the standard Godot `.pck` (`src/XueGod/images/`), while still exposing an optional runtime **Custom Portrait Override** folder (`<ModDir>/custom_portraits/`) for local swaps or community customization.
+We will keep all real classmate photographs and personal memes out of Git: the repository and shipped `.pck` will contain clean **Placeholder Art**, while the installed mod exposes an external **Custom Portrait Override** folder where players can drop images named after cards or the character to replace portraits at runtime.
 
 ## Considered Options
 
-- **Placeholders only in `.pck`**: Safe before consent, but leaves the default install visually bare and requires extra manual copying for every friend.
-- **Bundled approved art in `.pck` + optional `custom_portraits/` runtime override**: Out-of-the-box visual polish via native Godot `res://` loading, while preserving zero-rebuild local portrait swapping and keeping unapproved raw source folders gitignored.
+- **Commit classmate photos directly into Git and `.pck`**: Simplest build pipeline, but risks leaking personal photos on a public repository and prevents other players from swapping in their own friends' portraits.
+- **Build-time-only local override**: Protects Git privacy, but forces anyone who wants to insert classmate portraits or memes to install Godot and rebuild the `.pck`.
+- **`.pck` placeholders + runtime external override folder**: Keeps Git clean and privacy-safe, guarantees out-of-the-box visual completeness via `.pck`, and lets any end user drop classmate photos or memes into the mod folder with zero build tooling.
 
 ## Consequences
 
-- Approved character visuals (`select_bg`, `select_icon`, `icon`, `combat`) and cleaned card portraits live under `src/XueGod/images/` and pack into `XueGod.pck`.
-- Cards without finished artwork gracefully fall back to a clean bundled placeholder art (`card.png`) until replaced.
-- `<ModDir>/custom_portraits/` remains gitignored and optionally overrides any card or character texture at runtime with cached smart aspect-ratio cropping.
+- Refines ADR-0001: `.pck` remains the authoritative bundle for scenes, localization, and default placeholder art, while a narrow, cached runtime override loader handles optional user-provided images.
+- The runtime override loader must normalize arbitrary aspect ratios (center-crop/scale) and cache textures once so uneven photos never distort card frames or leak GPU memory.
+- Ships a clear folder guide mapping card/character IDs to filenames so non-technical friends can drop images in effortlessly.

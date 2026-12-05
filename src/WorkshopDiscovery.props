@@ -1,0 +1,27 @@
+<Project>
+  <!--
+    从 Steam 创意工坊目录里找 BaseLib.dll，避免在仓库里写死本机绝对路径。
+    创意工坊路径推导：<sts2>\..\..\workshop\content\2868840\<itemid>\BaseLib\BaseLib.dll
+    想钉死版本就把 local.props 里 BaseLibPath 填上（优先于这里）。
+  -->
+
+  <PropertyGroup>
+    <SteamAppsDir Condition="'$(Sts2Path)' != ''">$([System.IO.Path]::GetFullPath('$(Sts2Path)\..\..'))</SteamAppsDir>
+    <Sts2WorkshopDir Condition="'$(Sts2WorkshopDir)' == '' and '$(SteamAppsDir)' != ''">$(SteamAppsDir)\workshop\content\2868840</Sts2WorkshopDir>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(BaseLibPath)' == '' and '$(Sts2WorkshopDir)' != ''">
+    <!-- 只匹配 <itemid>\BaseLib\BaseLib.dll 这种官方目录结构 -->
+    <BaseLibCandidate Include="$(Sts2WorkshopDir)\*\BaseLib\BaseLib.dll" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <AutoBaseLibPath>@(BaseLibCandidate)</AutoBaseLibPath>
+    <BaseLibPath Condition="'$(BaseLibPath)' == ''">$(AutoBaseLibPath)</BaseLibPath>
+  </PropertyGroup>
+
+  <Target Name="WarnMissingBaseLib" BeforeTargets="BeforeBuild">
+    <Warning Condition="'$(BaseLibPath)' == '' or !Exists('$(BaseLibPath)')"
+             Text="没有找到 BaseLib.dll（订阅 BaseLib 创意工坊项，或在 local.props 里设置 BaseLibPath）。" />
+  </Target>
+</Project>

@@ -1,0 +1,10 @@
+{
+  "XUEGOD-XUE_GOD_ICE_BLACK_TEA_POTION.title": "Iced Black Tea",
+  "XUEGOD-XUE_GOD_ICE_BLACK_TEA_POTION.description": "[gold]Blame-Shift[/gold]: end [gold]Meltdown[/gold] and remove all [gold]Pressure[/gold], then gain 8 [gold]Block[/gold].",
+
+  "XUEGOD-XUE_GOD_ESPRESSO_POTION.title": "Espresso Shot",
+  "XUEGOD-XUE_GOD_ESPRESSO_POTION.description": "[gold]Overdraft[/gold]: gain 3 [gold]Energy[/gold], draw 2 cards, and gain 2 [gold]Pressure[/gold].\nWhile in [gold]Meltdown[/gold], the Energy and cards still apply but no Pressure accumulates.",
+
+  "XUEGOD-XUE_GOD_EXAM_AURA_POTION.title": "Exam God Aura",
+  "XUEGOD-XUE_GOD_EXAM_AURA_POTION.description": "Gain 1 [gold]XueGod Form[/gold] and 2 [gold]Pressure[/gold]."
+}
